@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+header {
+    background-color: blueviolet;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 20px 30px;
+}
+#logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+.title {
+    flex: 1;
+    text-align: center;
+}
+.about {
+    display: flex;
+    gap: 20px;
+    padding: 40px;
+    align-items: center;
+}
+
+.about img {
+    width: 200px;
+    border-radius: 50%;
+}
+
+.skills, .projects, .resume, .contact {
+    padding: 30px 40px;
+}
+
+.skills ul {
+    list-style-type: square;
+}
+
+.project-card {
+    background: white;
+    padding: 15px;
+    margin-top: 10px;
+    border-left: 4px solid #1f3c88;
+}
+
+.resume a {
+    text-decoration: none;
+    color: white;
+    background: #1f3c88;
+    padding: 10px 15px;
+    border-radius: 4px;
+}
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}

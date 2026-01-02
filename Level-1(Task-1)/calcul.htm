@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="calstyle.css">
+</head>
+<body>
+    <div class="Calc">
+        <input type="text" id="display" disabled>
+        <div class="buttons">
+
+            <button class="btn" onclick="addValues('7')">7</button>
+            <button class="btn" onclick="addValues('8')">8</button>
+            <button class="btn" onclick="addValues('9')">9</button>
+            <button class="operator" onclick="addValues('/')">/</button>
+
+            <button class="btn" onclick="addValues('4')">4</button>
+            <button class="btn" onclick="addValues('5')">5</button>
+            <button class="btn" onclick="addValues('6')">6</button>
+            <button class="operator" onclick="addValues('*')">*</button>
+
+            <button class="btn" onclick="addValues('1')">1</button>
+            <button class="btn" onclick="addValues('2')">2</button>
+            <button class="btn" onclick="addValues('3')">3</button>
+            <button class="operator" onclick="addValues('-')">-</button>
+
+            <button class="clear" onclick="clearScreen()">AC</button>
+            <button class="btn" onclick="addValues('0')">0</button>
+            <button class="equal" onclick="solve()">=</button>
+            <button class="operator" onclick="addValues('+')">+</button>
+
+        </div>
+    </div>
+
+    <script src="calcula.js"></script>
+</body>
+</html>
